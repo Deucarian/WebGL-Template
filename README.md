@@ -1,4 +1,4 @@
-# Deucarian WebGL Template
+# KernKit WebGL Template
 
 `com.deucarian.webgl-template` owns the reusable browser page around a Unity
 WebGL player. It is extracted from the Report Viewer donor and provides a
