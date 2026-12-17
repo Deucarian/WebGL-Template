@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.webgl-template",
   "version": "0.1.2",
-  "displayName": "Deucarian WebGL Template",
-  "description": "Reusable browser shell, lifecycle bridge, and project synchronization for Deucarian Unity WebGL applications.",
+  "displayName": "KernKit WebGL Template",
+  "description": "Reusable browser shell, lifecycle bridge, and project synchronization for Unity WebGL applications using KernKits.",
   "unity": "6000.0",
   "license": "MIT",
   "author": {
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/Deucarian/WebGL-Template.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "webgl",
     "template",
     "browser",
