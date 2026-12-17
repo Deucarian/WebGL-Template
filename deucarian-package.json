@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.webgl-template",
-  "displayName": "Deucarian WebGL Template",
+  "displayName": "KernKit WebGL Template",
   "samplePolicy": "tool",
   "ownedCapabilities": [
     "webgl-browser-template"
